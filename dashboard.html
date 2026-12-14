@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Student Dashboard</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar" id="sidebar">
+    <div class="brand">Student Portal<span></span></div>
+    <nav class="nav" id="nav">
+      <button data-view="overview" class="active">Dashboard</button>
+      <button data-view="attendance">Attendance</button>
+      <button data-view="exams">Exam marks</button>
+      <button data-view="tests">Class tests</button>
+      <button data-view="timetable">Timetable</button>
+    </nav>
+    <button class="logout" id="logout">Log out</button>
+  </aside>
+  <main class="main">
+    <div class="top">
+      <div><h1 id="title">Dashboard</h1><p id="who"></p></div>
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu">Menu</button>
+    </div>
+    <div id="view"></div>
+  </main>
+</div>
+<script src="js/dashboard.js"></script>
+</body>
+</html>

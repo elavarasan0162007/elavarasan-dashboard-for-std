@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Student Login</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="auth">
+  <section class="auth-side">
+    <div class="mark"></div>
+    <h1>Your attendance and marks, in one place.</h1>
+    <p>Sign in to see your attendance, exam results, class tests and timetable.</p>
+  </section>
+  <main class="auth-main">
+    <form class="auth-card" id="loginForm" novalidate>
+      <h2 id="title">Student login</h2>
+      <p class="sub" id="sub">Use your roll number and password.</p>
+      <div id="step1">
+      <label for="roll">Roll number</label>
+      <input id="roll" autocomplete="username" required>
+      <label for="pass">Password</label>
+      <input id="pass" type="password" autocomplete="current-password" required>
+      <div class="msg" id="msg" role="alert"></div>
+      <button class="btn" type="submit">Send OTP</button>
+      <p class="alt">New student? <a href="register.html">Create an account</a></p>
+      </div>
+    </form>
+  </main>
+</div>
+<script src="js/auth.js"></script>
+</body>
+</html>

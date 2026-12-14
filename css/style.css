@@ -1,0 +1,77 @@
+:root{--ink:#1d2b4f;--paper:#f5f6f8;--card:#fff;--line:#e1e4ea;--accent:#f0a500;--ok:#2f8f6b;--bad:#d9534f;--muted:#68728a}
+*{box-sizing:border-box;margin:0}
+body{font-family:"Segoe UI",Tahoma,Arial,sans-serif;background:var(--paper);color:var(--ink);line-height:1.5}
+a{color:var(--ink);font-weight:600}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+/* ---------- Login / Register ---------- */
+.auth{display:grid;grid-template-columns:1fr 1fr;min-height:100vh}
+.auth-side{background:var(--ink);color:#fff;padding:56px;display:flex;flex-direction:column;justify-content:center}
+.auth-side h1{font-family:Georgia,serif;font-size:2.4rem;line-height:1.2;max-width:12em}
+.auth-side p{margin-top:16px;color:#c3cbe0;max-width:26em}
+.auth-side .mark{width:48px;height:6px;background:var(--accent);margin-bottom:24px}
+.auth-main{display:flex;align-items:center;justify-content:center;padding:32px}
+.auth-card{width:100%;max-width:400px}
+.auth-card h2{font-size:1.6rem;margin-bottom:4px}
+.auth-card .sub{color:var(--muted);margin-bottom:24px}
+label{display:block;font-weight:600;font-size:.9rem;margin:14px 0 4px}
+input,select{width:100%;padding:11px 12px;border:1px solid #c9cfdb;border-radius:6px;font:inherit;background:#fff;color:var(--ink)}
+.btn{margin-top:22px;width:100%;padding:12px;border:0;border-radius:6px;background:var(--ink);color:#fff;font:inherit;font-weight:700;cursor:pointer}
+.btn:hover{background:#2b3d6b}
+.msg{margin-top:14px;padding:10px 12px;border-radius:6px;background:#fdecea;color:#a12622;font-size:.9rem;display:none}
+.msg.show{display:block}
+.alt{margin-top:20px;text-align:center;color:var(--muted)}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+
+/* ---------- Dashboard layout ---------- */
+.app{display:grid;grid-template-columns:240px 1fr;min-height:100vh}
+.sidebar{background:var(--ink);color:#fff;padding:24px 14px;display:flex;flex-direction:column;position:sticky;top:0;height:100vh}
+.brand{font-family:Georgia,serif;font-size:1.25rem;padding:0 10px 22px}
+.brand span{display:block;width:36px;height:4px;background:var(--accent);margin-top:8px}
+.nav button{display:block;width:100%;text-align:left;padding:11px 12px;margin-bottom:4px;border:0;border-radius:6px;background:none;color:#c3cbe0;font:inherit;cursor:pointer}
+.nav button:hover{background:rgba(255,255,255,.08)}
+.nav button.active{background:var(--accent);color:#1d2b4f;font-weight:700}
+.logout{margin-top:auto;padding:11px 12px;border:1px solid rgba(255,255,255,.3);border-radius:6px;background:none;color:#fff;font:inherit;cursor:pointer}
+.main{padding:28px 32px;min-width:0}
+.top{display:flex;justify-content:space-between;align-items:center;margin-bottom:22px;gap:12px}
+.top h1{font-size:1.5rem}
+.top p{color:var(--muted);font-size:.9rem}
+.menu-btn{display:none;padding:8px 12px;border:1px solid var(--line);border-radius:6px;background:#fff;font:inherit;cursor:pointer}
+
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:16px;margin-bottom:20px}
+.stat{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--accent);border-radius:8px;padding:16px}
+.stat b{font-size:1.8rem;display:block}
+.stat small{color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:18px;margin-bottom:20px;min-width:0}
+.grid .card{margin-bottom:0}
+.card h3{font-size:1.05rem;margin-bottom:12px}
+canvas{width:100%;display:block}
+.tbl-wrap{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:.92rem}
+th,td{padding:10px 12px;text-align:left;border-bottom:1px solid var(--line);white-space:nowrap}
+th{background:#eef0f5}
+.bar{height:8px;background:#e8ebf1;border-radius:4px;min-width:90px}
+.bar i{display:block;height:100%;border-radius:4px}
+.pill{padding:2px 9px;border-radius:12px;font-size:.8rem;font-weight:600}
+.pill.ok{background:#dff3ea;color:#1f6b4f}.pill.bad{background:#fbe3e2;color:#a12622}
+.tt td.brk{background:#fff4d6;text-align:center;color:#8a6500;font-weight:600}
+
+@media(max-width:800px){
+  .auth{grid-template-columns:1fr}.auth-side{padding:32px}.auth-side h1{font-size:1.7rem}
+  .app{grid-template-columns:1fr}
+  .sidebar{position:fixed;left:-250px;width:240px;z-index:5;transition:left .2s}
+  .sidebar.open{left:0}
+  .menu-btn{display:block}.main{padding:18px}
+}
+@media(prefers-reduced-motion:reduce){.sidebar{transition:none}}
+
+/* ---------- OTP step ---------- */
+[hidden]{display:none!important}
+.otp-input{letter-spacing:.55em;text-align:center;font-size:1.7rem;font-weight:700;padding-left:.55em}
+.demo{margin-top:14px;padding:10px 12px;border-radius:6px;background:#fff4d6;color:#6b4e00;font-size:.88rem}
+.demo b{font-size:1.1rem;letter-spacing:.2em}
+.timer{margin-top:12px;color:var(--muted);font-size:.9rem;text-align:center}
+.link-btn{background:none;border:0;color:var(--ink);font:inherit;font-weight:600;text-decoration:underline;cursor:pointer;padding:4px}
+.link-btn:disabled{color:var(--muted);text-decoration:none;cursor:default}
+.otp-links{display:flex;justify-content:space-between;margin-top:10px}
